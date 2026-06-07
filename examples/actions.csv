@@ -1,0 +1,4 @@
+action_id,description,owner,due_date,status,risk
+A1,Add hot-key dashboard,Ada,2026-06-15,open,medium
+A2,Document cache rollback runbook,Grace,2026-06-18,in_progress,low
+A3,Load test cache shard failover,Lin,2026-06-20,open,high

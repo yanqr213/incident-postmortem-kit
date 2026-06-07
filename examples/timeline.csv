@@ -1,0 +1,6 @@
+timestamp,event,actor,type
+2026-06-01T10:05:00Z,Alert fired for checkout p95 latency,monitoring,detection
+2026-06-01T10:12:00Z,On-call acknowledged incident,Ada,acknowledgement
+2026-06-01T10:25:00Z,Database query volume confirmed elevated,Grace,diagnosis
+2026-06-01T10:45:00Z,Rolled back cache change,Grace,mitigation
+2026-06-01T11:20:00Z,Latency returned to baseline,Ada,resolution

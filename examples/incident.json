@@ -1,0 +1,15 @@
+{
+  "incident_id": "INC-2026-042",
+  "title": "Checkout latency spike",
+  "service": "checkout-api",
+  "severity": "SEV2",
+  "started_at": "2026-06-01T10:00:00Z",
+  "detected_at": "2026-06-01T10:05:00Z",
+  "acknowledged_at": "2026-06-01T10:12:00Z",
+  "mitigated_at": "2026-06-01T10:45:00Z",
+  "resolved_at": "2026-06-01T11:20:00Z",
+  "summary": "Checkout latency increased after a cache rollout.",
+  "customer_impact": "About 8% of checkout attempts experienced response times above 5 seconds.",
+  "root_cause": "A cache shard hot key amplified database calls after the rollout.",
+  "risk_tags": ["cache", "database", "rollback"]
+}
